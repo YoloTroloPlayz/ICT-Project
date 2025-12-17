@@ -1,0 +1,58 @@
+﻿<Window x:Class="CSharpProject.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="MainWindow" Height="450" Width="800" Closing="Window_Closing">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="1*"/>
+            <ColumnDefinition Width="2*"/>
+            <ColumnDefinition Width="1*"/>
+        </Grid.ColumnDefinitions>
+
+        <Label Grid.Row="0" Grid.Column="0"
+               Content="Kies je COM poort:"
+               HorizontalAlignment="Right"
+               VerticalAlignment="Center"
+               Margin="0,10,10,10"/>
+
+        <ComboBox x:Name="ComPoorten"
+                  Grid.Row="0" Grid.Column="1"
+                  VerticalAlignment="Center"
+                  HorizontalAlignment="Stretch"
+                  Margin="10" DropDownOpened="ComPoorten_DropDownOpened"/>
+
+        <Button x:Name="ConnectComPoorten"
+                Grid.Row="0" Grid.Column="2"
+                Content="Connect"
+                Width="100"
+                Height="30"
+                Margin="10"
+                VerticalAlignment="Center"
+                HorizontalAlignment="Left"
+                Click="ConnectComPoorten_Click"/>
+
+        <Label x:Name="Getal_1"
+               Grid.Row="1" Grid.ColumnSpan="3"
+               Content="000"
+               HorizontalAlignment="Center"
+               Margin="0,20,0,10"
+               FontSize="32"/>
+
+        <Button x:Name="DeGokKnop"
+                Grid.Row="2" Grid.ColumnSpan="3"
+                Content="Draai het rad"
+                Width="400"
+                Height="150"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Top"
+                Margin="0,20,0,0"
+                Click="DeGokKnop_Click"/>
+    </Grid>
+</Window>
